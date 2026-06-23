@@ -1,0 +1,6 @@
+{
+  "name": "Powerwall",
+  "description": "Explora, reserva y gestiona tu sesión de carga en la red de carga residencial y comercializada de Powerwall",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
